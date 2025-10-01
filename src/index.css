@@ -1,0 +1,133 @@
+:root{
+  --primary-color: #222;
+  --secondary-color: #fff;
+  --green-color: #A3CB38;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--primary-color);
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--secondary-color);
+}
+
+h1,h2,h3,h4,h5,h6{
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--primary-color);
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+ul,ol{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+}
+li{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+  
+h1{
+  font-size: 60px;
+}
+
+h2{
+  font-size: 40px;
+}
+
+h3{
+  font-size: 30px;
+}
+
+h4{
+  font-size: 20px;
+}
+
+h5{
+  font-size: 15px;
+}
+
+h6{
+  font-size: 12px;
+}
+
+p{
+  font-size: 18px;
+}
+.p{
+  font-size: 16px;
+}
+
+
+/* button */
+button{
+  padding: 10px 30px;
+  background-color: var(--green-color);
+  color: var(--secondary-color);
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+button:hover{
+  background-color: var(--primary-color);
+}
+
+
+
+
+/* Media Queries */
+@media (max-width: 768px) {
+  h1{
+    font-size: 40px;
+  }
+
+  h2{
+    font-size: 30px;
+  }
+
+  h3{
+    font-size: 20px;
+  }
+
+  h4{
+    font-size: 15px;
+  }
+
+  h5{
+    font-size: 12px;
+  }
+
+  h6{
+    font-size: 10px;
+  }
+
+  p{
+    font-size: 16px;
+  }
+
+  .p{
+    font-size: 14px;
+  }
+}
+  
